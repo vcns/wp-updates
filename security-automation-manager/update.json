@@ -1,18 +1,18 @@
 {
   "name": "Security Automation Manager",
   "slug": "security-automation-manager",
-  "version": "2.16.0",
+  "version": "2.16.1",
   "author": "VCNS Tech Ltd",
   "author_homepage": "https://vcns.tech",
   "requires": "6.4",
   "tested": "7.2",
   "requires_php": "8.1",
   "download_url": "https://vcns.github.io/wp-updates/security-automation-manager/security-automation-manager-latest.zip",
-  "sha256": "8cb1e84d70854dee62f2b6bccead741ff4eed4f28089cbcbb850bdf56fe746fb",
-  "last_updated": "2026-12-01",
+  "sha256": "ddbe946f4589fad18f59cee9bbfa12860029d7bd668d9bcd11aa3c4e0e3cf7f8",
+  "last_updated": "2026-12-13",
   "homepage": "https://github.com/vcns/security-automation-manager",
   "sections": {
     "description": "Strict HTTP security header rollout, reporting, and decision review for WordPress.",
-    "changelog": "See https://github.com/vcns/security-automation-manager/releases/tag/v2.16.0"
+    "changelog": "See https://github.com/vcns/security-automation-manager/releases/tag/v2.16.1"
   }
 }
